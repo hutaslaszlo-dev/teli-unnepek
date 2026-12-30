@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  font-family: Georgia, serif;
+  color: #f5ecd7;
+  background-color: #0f2f24;
+}
+
+/* a kepernyo ket reszre van osztva */
+.bal {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background-color: #0a2019;
+  border-right: 3px solid #d4af37;
+}
+
+.jobb {
+  width: 55%;
+  padding: 50px 60px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#fa {
+  width: 90%;
+  max-width: 400px;
+  filter: brightness(0.5);
+  transition: 1s;
+}
+
+/* ezt az osztalyt a javascript teszi ra */
+#fa.vilagit {
+  filter: brightness(1.15) drop-shadow(0 0 25px #ffd166);
+}
+
+#kapcsolo {
+  margin-top: 25px;
+  padding: 12px 25px;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  color: #d4af37;
+  background: none;
+  border: 2px solid #d4af37;
+  cursor: pointer;
+}
+
+#kapcsolo:hover {
+  color: #0a2019;
+  background-color: #d4af37;
+}
+
+h1 {
+  margin: 0;
+  font-size: 56px;
+  font-weight: normal;
+  color: #d4af37;
+}
+
+h2 {
+  font-weight: normal;
+  color: #d4af37;
+}
+
+.datum {
+  margin-top: 0;
+  font-style: italic;
+}
+
+/* udvozlolap */
+details {
+  margin: 30px 0;
+  padding: 18px 22px;
+  color: #3a2a10;
+  background-color: #f5ecd7;
+  border: 5px double #a8842a;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details p {
+  font-size: 22px;
+  font-style: italic;
+  text-align: center;
+}
+
+.vissza {
+  color: #d4af37;
+}
+
+/* telefonon egymas ala kerulnek */
+@media (max-width: 800px) {
+  body {
+    flex-direction: column;
+  }
+
+  .bal,
+  .jobb {
+    width: 100%;
+  }
+
+  .bal {
+    border-right: none;
+    border-bottom: 3px solid #d4af37;
+  }
+
+  .jobb {
+    padding: 30px 20px;
+  }
+
+  #fa {
+    max-width: 240px;
+  }
+}
