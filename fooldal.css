@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: Georgia, serif;
+  color: white;
+  /* csillagos eg */
+  background-color: #14213d;
+  background-image:
+    radial-gradient(white 1px, transparent 2px),
+    radial-gradient(#9fb8e0 1px, transparent 2px);
+  background-size: 110px 110px, 70px 70px;
+  background-position: 0 0, 30px 45px;
+}
+
+h1 {
+  font-size: 54px;
+  margin: 40px 10px 5px;
+}
+
+.alcim {
+  font-size: 20px;
+  margin: 0 0 30px;
+}
+
+.hold {
+  position: absolute;
+  top: 40px;
+  right: 8%;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #fdf3c8;
+  box-shadow: 0 0 40px #fdf3c8;
+}
+
+/* a haz */
+.haz {
+  width: 90%;
+  max-width: 620px;
+  margin-top: auto;
+}
+
+.teto {
+  height: 130px;
+  background-color: white;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.fal {
+  display: flex;
+  justify-content: space-around;
+  width: 88%;
+  margin: 0 auto;
+  padding: 35px 10px 50px;
+  background-color: #6d4030;
+}
+
+.ablak {
+  width: 42%;
+  padding: 15px;
+  background-color: #ffdf91;
+  border: 8px solid #40231a;
+  color: #40231a;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.ablak img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  margin-bottom: 10px;
+}
+
+.ablak:hover,
+.ablak:focus {
+  background-color: #fff3cf;
+  box-shadow: 0 0 35px #ffdf91;
+}
+
+.ho {
+  width: 100%;
+  height: 70px;
+  background-color: white;
+}
+
+/* telefonon */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 38px;
+  }
+
+  .hold {
+    display: none;
+  }
+
+  .ablak {
+    width: 47%;
+    padding: 8px;
+    font-size: 17px;
+  }
+
+  .ablak img {
+    height: 110px;
+  }
+}
