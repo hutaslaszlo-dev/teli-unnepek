@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  text-align: center;
+  color: #3b1a1a;
+  background-color: #fff6ea;
+}
+
+header {
+  padding: 20px 20px 45px;
+  color: white;
+  /* piros csikok, mint a nyalokan */
+  background: repeating-linear-gradient(45deg, #c62828 0 30px, #b32020 30px 60px);
+  border-bottom: 18px solid white;
+}
+
+header h1 {
+  font-size: 48px;
+  margin: 25px 0 5px;
+}
+
+header p {
+  font-size: 22px;
+  margin: 0;
+}
+
+.vissza {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 25px;
+  background-color: white;
+  color: #b32020;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.vissza:hover {
+  background-color: #ffe3e3;
+}
+
+/* csizma */
+.csizma-resz {
+  padding: 30px 20px 10px;
+}
+
+#csizma {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+#csizma img {
+  width: 210px;
+  transition: 0.2s;
+}
+
+#csizma:hover img {
+  transform: rotate(-6deg);
+}
+
+#ajandek {
+  min-height: 35px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* kartyak */
+.kartyak {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+.kartya {
+  width: 290px;
+  padding: 10px 22px 20px;
+  background-color: white;
+  border: 4px dashed #c62828;
+  border-radius: 25px;
+  line-height: 1.5;
+}
+
+.kartya h2 {
+  color: #c62828;
+}
+
+footer {
+  margin-top: 25px;
+  padding: 25px;
+  font-size: 22px;
+  color: white;
+  background-color: #c62828;
+}
