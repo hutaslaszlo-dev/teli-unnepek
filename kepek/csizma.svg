@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220">
+  <!-- ajandekok -->
+  <rect x="62" y="22" width="34" height="50" fill="#2e8b57"/>
+  <rect x="75" y="22" width="8" height="50" fill="#ffd166"/>
+  <circle cx="118" cy="42" r="20" fill="#f4a03a"/>
+  <!-- csizma -->
+  <path d="M55 60 H140 V140 Q185 145 185 175 V195 H55 Z" fill="#c62828"/>
+  <rect x="50" y="193" width="140" height="14" rx="5" fill="#4a2c20"/>
+  <!-- szor -->
+  <rect x="45" y="52" width="105" height="30" rx="15" fill="#ffffff"/>
+</svg>
